@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+- New **Ion Atom Classic**: One Dark Pro's token colors (purple keywords, blue functions, yellow types, green strings, red variables) on Ion's navy background, with Ion's white constants.
+- Light themes: every token color is darker, so code stays readable on the light background and the current-line highlight (at least 8:1 for code, 7:1 for comments and punctuation).
+
 ## 0.5.1
 - README: new screenshots of every variant in Maple Mono, previews of the Neutral variants, and a shorter overlay image.
 

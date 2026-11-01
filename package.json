@@ -2,7 +2,7 @@
   "name": "ion-atom-theme",
   "displayName": "Ion Atom Theme",
   "description": "Blue and red dark and light themes inspired by the ion atom, with a distinct color for every token type",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "publisher": "Saniee",
   "repository": {
     "type": "git",
@@ -65,6 +65,11 @@
         "label": "Ion Atom Neutral Fusion",
         "uiTheme": "vs-dark",
         "path": "./ion-neutral-fusion-color-theme.json"
+      },
+      {
+        "label": "Ion Atom Classic",
+        "uiTheme": "vs-dark",
+        "path": "./ion-classic-color-theme.json"
       }
     ]
   },

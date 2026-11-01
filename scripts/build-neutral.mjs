@@ -17,6 +17,25 @@ const variants = [
   { base: "ion-color-theme.json", out: "ion-neutral-color-theme.json", name: "Ion Atom Neutral" },
   { base: "ion-light-color-theme.json", out: "ion-neutral-light-color-theme.json", name: "Ion Atom Neutral Light" },
   { base: "ion-fusion-color-theme.json", out: "ion-neutral-fusion-color-theme.json", name: "Ion Atom Neutral Fusion" },
+  // One Dark Pro's own token colors on Ion's navy background and UI.
+  // Constants stay Ion white instead of One Dark orange; comments stay Ion grey-blue.
+  {
+    base: "ion-color-theme.json", out: "ion-classic-color-theme.json", name: "Ion Atom Classic",
+    roles: {
+      punctuation: "#abb2bf",
+      keyword: "#c678dd",
+      operator: "#56b6c2",
+      string: "#98c379",
+      escape: "#56b6c2",
+      func: "#61afef",
+      type: "#e5c07b",
+      module: "#e5c07b",
+      variable: "#e06c75",
+      parameter: "#e06c75",
+      property: "#e06c75",
+      decorator: "#56b6c2",
+    },
+  },
 ];
 
 // Each role takes its color from the base theme rule that owns this scope,
@@ -162,9 +181,9 @@ function roleColors(theme) {
   return colors;
 }
 
-function build({ base, out, name }) {
+function build({ base, out, name, roles }) {
   const theme = JSON.parse(readFileSync(join(root, base), "utf8"));
-  const c = roleColors(theme);
+  const c = { ...roleColors(theme), ...roles };
 
   const tokenColors = rules.map(([role, scope, fontStyle]) => {
     const settings = {};

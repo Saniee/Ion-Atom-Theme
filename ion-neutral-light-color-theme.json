@@ -178,24 +178,24 @@
     "statusBarItem.warningForeground": "#f1f5fa"
   },
   "semanticTokenColors": {
-    "local": "#9d2033",
-    "field": "#3a58b0",
-    "extensionMethod": "#1b44da",
-    "recordClass": "#0a74b8",
-    "recordStruct": "#0a74b8",
-    "delegate": "#0a74b8",
-    "builtinType": "#0a74b8",
-    "selfTypeKeyword": "#0a74b8",
+    "local": "#8c1d2d",
+    "field": "#2e458a",
+    "extensionMethod": "#173ab8",
+    "recordClass": "#074c79",
+    "recordStruct": "#074c79",
+    "delegate": "#074c79",
+    "builtinType": "#074c79",
+    "selfTypeKeyword": "#074c79",
     "selfKeyword": {
-      "foreground": "#86432d",
+      "foreground": "#723926",
       "fontStyle": "italic"
     },
     "lifetime": {
-      "foreground": "#86432d",
+      "foreground": "#723926",
       "fontStyle": "italic"
     },
     "label": {
-      "foreground": "#86432d",
+      "foreground": "#723926",
       "fontStyle": "italic"
     },
     "boolean": "#0a1a2b",
@@ -223,21 +223,21 @@
       "foreground": "#0a1a2b",
       "fontStyle": "bold"
     },
-    "macroBang": "#1b44da",
-    "procMacro": "#1b44da",
-    "attribute": "#8c4cd1",
-    "builtinAttribute": "#8c4cd1",
-    "derive": "#8c4cd1",
-    "deriveHelper": "#8c4cd1",
-    "attributeBracket": "#5f7281",
-    "formatSpecifier": "#0b7a85",
-    "escapeSequence": "#0b7a85",
-    "invalidEscapeSequence": "#b40919",
-    "unresolvedReference": "#b40919",
-    "tomlTableKey": "#3a58b0",
-    "tomlArrayKey": "#3a58b0",
+    "macroBang": "#173ab8",
+    "procMacro": "#173ab8",
+    "attribute": "#62299f",
+    "builtinAttribute": "#62299f",
+    "derive": "#62299f",
+    "deriveHelper": "#62299f",
+    "attributeBracket": "#475561",
+    "formatSpecifier": "#075158",
+    "escapeSequence": "#075158",
+    "invalidEscapeSequence": "#960715",
+    "unresolvedReference": "#960715",
+    "tomlTableKey": "#2e458a",
+    "tomlArrayKey": "#2e458a",
     "variable.defaultLibrary:lua": "#14327a",
-    "struct:lua": "#9d2033",
+    "struct:lua": "#8c1d2d",
     "parameter:dockerfile": {
       "foreground": "#2a3f52",
       "fontStyle": ""
@@ -260,7 +260,7 @@
         "punctuation.definition.tag"
       ],
       "settings": {
-        "foreground": "#5f7281"
+        "foreground": "#475561"
       }
     },
     {
@@ -269,7 +269,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#587084",
+        "foreground": "#435564",
         "fontStyle": "italic"
       }
     },
@@ -281,7 +281,7 @@
         "string.quoted.docstring"
       ],
       "settings": {
-        "foreground": "#42617b",
+        "foreground": "#39546b",
         "fontStyle": "italic"
       }
     },
@@ -291,7 +291,7 @@
         "keyword.other.documentation"
       ],
       "settings": {
-        "foreground": "#42617b",
+        "foreground": "#39546b",
         "fontStyle": "italic"
       }
     },
@@ -318,7 +318,7 @@
         "punctuation.definition.keyword.css"
       ],
       "settings": {
-        "foreground": "#4f1ce8"
+        "foreground": "#4516d5"
       }
     },
     {
@@ -328,7 +328,7 @@
         "punctuation.definition.character-class.regexp"
       ],
       "settings": {
-        "foreground": "#48687f"
+        "foreground": "#3a5467"
       }
     },
     {
@@ -336,7 +336,7 @@
         "keyword.other.unsafe"
       ],
       "settings": {
-        "foreground": "#b40919",
+        "foreground": "#960715",
         "fontStyle": "bold"
       }
     },
@@ -350,7 +350,7 @@
         "string.source.cmakecache"
       ],
       "settings": {
-        "foreground": "#644f02"
+        "foreground": "#5a4702"
       }
     },
     {
@@ -370,7 +370,7 @@
         "markup.underline.link"
       ],
       "settings": {
-        "foreground": "#0b7a85"
+        "foreground": "#075158"
       }
     },
     {
@@ -409,7 +409,7 @@
         "entity.other.attribute-name.id.css"
       ],
       "settings": {
-        "foreground": "#1b44da"
+        "foreground": "#173ab8"
       }
     },
     {
@@ -440,7 +440,7 @@
         "entity.other.attribute-name.parent-selector-suffix punctuation.definition.entity"
       ],
       "settings": {
-        "foreground": "#0a74b8"
+        "foreground": "#074c79"
       }
     },
     {
@@ -452,7 +452,7 @@
         "entity.name.lifetime"
       ],
       "settings": {
-        "foreground": "#86432d",
+        "foreground": "#723926",
         "fontStyle": "italic"
       }
     },
@@ -480,7 +480,7 @@
         "storage.source.cmake"
       ],
       "settings": {
-        "foreground": "#9d2033"
+        "foreground": "#8c1d2d"
       }
     },
     {
@@ -490,7 +490,7 @@
         "entity.name.label"
       ],
       "settings": {
-        "foreground": "#86432d",
+        "foreground": "#723926",
         "fontStyle": "italic"
       }
     },
@@ -516,7 +516,7 @@
         "variable.source.cmakecache"
       ],
       "settings": {
-        "foreground": "#3a58b0"
+        "foreground": "#2e458a"
       }
     },
     {
@@ -534,7 +534,7 @@
         "support.other.attribute"
       ],
       "settings": {
-        "foreground": "#8c4cd1"
+        "foreground": "#62299f"
       }
     },
     {
@@ -545,7 +545,7 @@
         "meta.array.table.toml support.type.property-name"
       ],
       "settings": {
-        "foreground": "#1b44da",
+        "foreground": "#173ab8",
         "fontStyle": "bold"
       }
     },
@@ -555,7 +555,7 @@
         "entity.name.section.markdown"
       ],
       "settings": {
-        "foreground": "#1b44da",
+        "foreground": "#173ab8",
         "fontStyle": "bold"
       }
     },
@@ -580,7 +580,7 @@
         "markup.quote"
       ],
       "settings": {
-        "foreground": "#587084",
+        "foreground": "#435564",
         "fontStyle": "italic"
       }
     },
@@ -589,7 +589,7 @@
         "markup.inserted"
       ],
       "settings": {
-        "foreground": "#0b7a85"
+        "foreground": "#075158"
       }
     },
     {
@@ -597,7 +597,7 @@
         "markup.deleted"
       ],
       "settings": {
-        "foreground": "#9d2033"
+        "foreground": "#8c1d2d"
       }
     },
     {
@@ -605,7 +605,7 @@
         "markup.changed"
       ],
       "settings": {
-        "foreground": "#644f02"
+        "foreground": "#5a4702"
       }
     },
     {
@@ -613,7 +613,7 @@
         "invalid"
       ],
       "settings": {
-        "foreground": "#b40919"
+        "foreground": "#960715"
       }
     }
   ]

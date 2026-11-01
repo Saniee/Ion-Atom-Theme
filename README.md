@@ -50,6 +50,10 @@ Neutral relies on TextMate grammars rather than language servers, so code looks 
   </tr>
 </table>
 
+### Classic
+
+**Ion Atom Classic** uses the Neutral roles with One Dark Pro's own token colors (purple keywords, blue functions, yellow types, green strings, red variables), on Ion's navy background. Constants stay white instead of orange.
+
 ## Supported languages
 
 The theme is tuned for these languages:  
@@ -98,7 +102,7 @@ npm run dev
 
 This opens `ion-demos` in an Extension Development Host with the theme loaded, and rebuilds the Neutral variants whenever a base theme changes. Pick a theme there with **Preferences: Color Theme**; if an edit doesn't show up, run **Developer: Reload Window**. You can also start the host with **F5** (the *Run Ion themes* launch config).
 
-The Neutral themes are generated from the base themes by `scripts/build-neutral.mjs`, so edit the base themes or that script, not the `ion-neutral-*` files. `npm run build:neutral` rebuilds them once, and packaging runs it automatically.
+The Neutral and Classic themes are generated from the base themes by `scripts/build-neutral.mjs`, so edit the base themes or that script, not the `ion-neutral-*` or `ion-classic-*` files. `npm run build:neutral` rebuilds them once, and packaging runs it automatically.
 
 ## License
 
